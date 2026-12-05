@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
    <meta charset="UTF-8">
-   <script type="application/ld+json">
+  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -66,10 +66,65 @@
         { "@type": "WebPageElement", "position": 3, "name": "03 / The Core Problem: Confusion Causes Chaos" },
         { "@type": "WebPageElement", "position": 4, "name": "04 / The Strategy: Beyond App Schema: Build a Coherent Knowledge Graph" },
         { "@type": "WebPageElement", "position": 5, "name": "05 / Governance & Standardisation: Schema as an Operational Framework" },
-        { "@type": "WebPageElement", "position": 6, "name": "06 / Summary & Action Plan: The Way Forward: Clarity, Organisation, Discovery" }
+        { "@type": "WebPageElement", "position": 6, "name": "06 / Summary & Action Plan: The Way Forward: Clarity, Organisation, Discovery" },
+        { "@type": "WebPageElement", "position": 7, "name": "07 / Frequently Asked Questions" }
       ]
     },
- {
+    {
+      "@type": "FAQPage",
+      "@id": "https://signal.simonkirrane.com/#faq",
+      "url": "https://signal.simonkirrane.com/",
+      "inLanguage": "en-GB",
+      "author": {
+        "@id": "https://www.simonkirrane.com/#person"
+      },
+      "isPartOf": {
+        "@id": "https://signal.simonkirrane.com/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is using Schema.org for GEO a formal technical standard?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Schema.org and JSON-LD are the technical standards. This blog is an editorial guide and content governance proposal built on them. Its argument is that organisations should agree on one canonical vocabulary for their products, people, and pricing across marketing, product, and documentation, then codify it in Schema to strip out ambiguity or establish a clean foundation for a new site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does structured data (JSON-LD) guarantee AI search citations or rankings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Structured data is strictly the base layer, not a cheat code, and the evidence of its impact varies by engine. The clearest documented example is Brave’s search pipeline, which preserves JSON-LD and table data when assembling context for a language model. Clear markup lowers the risk that a retrieval system misclassifies or ignores your product, pricing, or credentials—while original data, bottom-of-funnel utility, and third-party corroboration earn the citation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a ‘Schema-first’ GEO strategy mean writing JSON-LD before brand positioning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No—commercial positioning still defines your value, but you can use the rigid structure of Schema as a forcing function to shape those definitions. Because Schema demands explicit answers for what a product is, who it is for, what it does, and what it costs (such as pricing tiers and a featureList), working through those fields helps product and marketing teams align on one unambiguous truth concurrently. For an existing product, it is an opportunity to audit where messaging has drifted across channels—keeping in mind that Schema must always match what is visible on the page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you apply this without rebuilding an entire website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start by auditing entity drift on your highest-value commercial pages. Align product and author labels across your site, documentation, and marketplace listings; unify your JSON-LD around canonical @id anchors for your Organization, Person, SoftwareApplication, and Offer types; and connect them cleanly using sameAs and about properties. Pair key pages with structured HTML tables or static summaries that retrieval systems can parse directly, and assign one named owner to review definitions at each release."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the evidence that structured data and JSON-LD improve AI search retrieval?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The retrieval mechanism is documented in production for Brave’s search pipeline, while Brave’s benchmark showing a smaller model with structured context outperforming larger models is vendor-reported. Governance outcomes on this page draw from Simon Kirrane's editorial and search work at Kolekti and Future plc, while predictions around autonomous AI procurement agents remain forward-looking rather than universal."
+          }
+        }
+      ]
+    },
+    {
       "@type": "Person",
       "@id": "https://www.simonkirrane.com/#person",
       "name": "Simon Kirrane",
@@ -96,8 +151,8 @@
         "https://www.linkedin.com/in/simonkirrane/",
         "https://www.kolekti.com/authors/simon-kirrane",
         "https://himalayas.app/@simonkirrane",
-      "https://www.goodreads.com/author/list/3129148.Simon_Kirrane"
-]
+        "https://www.goodreads.com/author/list/3129148.Simon_Kirrane"
+      ]
     }
   ]
 }
@@ -138,6 +193,7 @@
         <a href="#sec-4">04. Strategy</a>
         <a href="#sec-5">05. Governance</a>
         <a href="#sec-6">06. Action Plan</a>
+       <a href="#sec-7">07. FAQ</a>
     </nav>
 </header>
 
@@ -353,6 +409,43 @@
                     <p>Protect entity authority and stop internal confusion before publishing.</p>
                 </div>
             </div>
+        </div>
+
+        <div class="closing-thought-box">
+            <span class="closing-label">Closing Thought</span>
+            <p>The organisations that will win in the AI era won't be the ones with the snappiest marketing copy. They'll be the ones whose entities are described so unambiguously that no machine, search engine, procurement agent, or LLM, could mistake them. I help companies build that semantic foundation, so their oh-so snappy copy gets seen. Let's talk about what that could look like for you.</p>
+            <a href="mailto:simonkirrane1@gmail.com" class="clean-cta-btn">Email me →</a>
+        </div>
+    </section>
+
+<!-- SECTION 7: FAQ -->
+    <section class="doc-section" id="sec-7">
+        <span class="section-counter">07 / FREQUENTLY ASKED QUESTIONS</span>
+        <h1>Frequently Asked Questions</h1>
+
+        <div class="narrative-block">
+            <h3>Is using Schema.org for GEO a formal technical standard?</h3>
+            <p>No. Schema.org and JSON-LD are the technical standards. This blog is an editorial guide and content governance proposal built on them. Its argument is that organisations should agree on one canonical vocabulary for their products, people, and pricing across marketing, product, and documentation, then codify it in Schema to strip out ambiguity or establish a clean foundation for a new site.</p>
+        </div>
+
+        <div class="narrative-block">
+            <h3>Does structured data (JSON-LD) guarantee AI search citations or rankings?</h3>
+            <p>No. Structured data is strictly the base layer, not a cheat code, and the evidence of its impact varies by engine. The clearest documented example is Brave’s search pipeline, which preserves JSON-LD and table data when assembling context for a language model. Clear markup lowers the risk that a retrieval system misclassifies or ignores your product, pricing, or credentials—while original data, bottom-of-funnel utility, and third-party corroboration earn the citation.</p>
+        </div>
+
+        <div class="narrative-block">
+            <h3>Does a ‘Schema-first’ GEO strategy mean writing JSON-LD before brand positioning?</h3>
+            <p>No—commercial positioning still defines your value, but you can use the rigid structure of Schema as a forcing function to shape those definitions. Because Schema demands explicit answers for what a product is, who it is for, what it does, and what it costs (such as pricing tiers and a <code>featureList</code>), working through those fields helps product and marketing teams align on one unambiguous truth concurrently. For an existing product, it is an opportunity to audit where messaging has drifted across channels—keeping in mind that Schema must always match what is visible on the page.</p>
+        </div>
+
+        <div class="narrative-block">
+            <h3>How do you apply this without rebuilding an entire website?</h3>
+            <p>Start by auditing entity drift on your highest-value commercial pages. Align product and author labels across your site, documentation, and marketplace listings; unify your JSON-LD around canonical <code>@id</code> anchors for your <code>Organization</code>, <code>Person</code>, <code>SoftwareApplication</code>, and <code>Offer</code> types; and connect them cleanly using <code>sameAs</code> and <code>about</code> properties. Pair key pages with structured HTML tables or static summaries that retrieval systems can parse directly, and assign one named owner to review definitions at each release.</p>
+        </div>
+
+        <div class="narrative-block">
+            <h3>What is the evidence that structured data and JSON-LD improve AI search retrieval?</h3>
+            <p>The retrieval mechanism is documented in production for Brave’s search pipeline, while Brave’s benchmark showing a smaller model with structured context outperforming larger models is vendor-reported. Governance outcomes on this page draw from Simon Kirrane's editorial and search work at Kolekti and Future plc, while predictions around autonomous AI procurement agents remain forward-looking rather than universal.</p>
         </div>
 
         <div class="closing-thought-box">
